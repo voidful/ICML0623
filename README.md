@@ -2,6 +2,8 @@
 
 互動式網頁，彙整 **ICML 2026**（第 43 屆 · 韓國首爾 COEX · 2026/7/6–11）中「Agent／機器人」與「AI 安全」兩大主題的論文，並提供教授 Fit 分析（PhD 申請導向）。資料來源為 **OpenReview** 官方 metadata。
 
+[調查首頁](index.html) · [教授資料頁](professors.html)
+
 ## 內容
 
 | 檔案 | 說明 |
